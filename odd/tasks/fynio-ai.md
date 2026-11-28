@@ -26,7 +26,7 @@ S8. Local adoption — the existing permanent rule in `~/Desktop/Scripts` must b
 - T2 — S2,S3,S6: generated instruction blocks and model detection. Route: inline. Status: done. Evidence: `inspect` reported `Scripts: /home/fynio/Desktop/fynio-scripts`, `Modelo detectado: big-pickle`; three marker blocks verified in both global files.
 - T3 — S4,S5: README, LICENSE, .gitignore, secret scan and tests. Route: inline. Status: done. Evidence: `npm test` 8/8 pass; `check-secrets .` found nothing.
 - T4 — S8: copy existing Scripts to fynio-scripts, update local configs, install fynio-ai locally, verify markers. Route: inline. Status: done. Evidence: 50M copied without deletion; six path references updated; global install 2 files, second install 0 files (idempotent); `06_fynio_ai_v1/` archived with README and indice entries.
-- T5 — S4: publish to GitHub as `fynio/fynio-ai` (public) using the already authenticated `fynio` account. Route: inline. Status: pending. Commit: TBD.
+- T5 — S4: publish to GitHub as `fynio/fynio-ai` (public) using the already authenticated `fynio` account. Route: inline. Status: done. Commit: c156973, pushed to `origin/main`. Evidence: `gh repo view` reports `visibility: PUBLIC`; `npm test` 8/8; `check-secrets .` clean. Native review: high tier triggered, user chose `declined` for this candidate only.
 
 ## Log
 
@@ -37,3 +37,5 @@ L2 (2026-11-28): OpenCode docs confirm `AGENTS.md` is the project/global instruc
 L3 (2026-11-28): Local adoption done without deleting anything. `~/Desktop/Scripts` (50M) copied to `~/Desktop/fynio-scripts`; path references updated in the global OpenCode instructions, global Claude instructions, the WhatsApp bot's `workspace/CLAUDE.md`, and the copied README/indice/PROMP_SCRIPTS. The installer ran with global scope: 2 files updated on first run, 0 on the second. Three blocks verified in both global files. A versioned copy of the installer was archived as `06_fynio_ai_v1/` and registered in `indice.md`.
 
 L4 (2026-11-28): Risk line for the implementation — `Risk: none`. This is a new repository: no existing public API, CLI flag, config format or shared helper is changed; the marker blocks are additive and idempotent, verified by tests and by the second install run. No data, auth or delivery code is touched.
+
+L5 (2026-11-28): Published as `https://github.com/fynio/fynio-ai` (public) on commit `c156973`. The native risk assessment marked the candidate high because the CLI is executable; the user chose "Omitir esta vez" (`declined`) for this candidate only, so no review record was created. The reviewer switch was left unchanged. Post-push verification: 8/8 tests pass and the secret scan reports no findings.
