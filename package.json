@@ -1,0 +1,28 @@
+{
+  "name": "fynio-ai",
+  "version": "1.0.0",
+  "description": "Instalador multiplataforma que configura estilo ñero, carpeta de scripts y modelo de respaldo en AGENTS.md y CLAUDE.md.",
+  "type": "module",
+  "bin": {
+    "fynio-ai": "bin/fynio-ai.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check-secrets": "node bin/fynio-ai.js check-secrets .",
+    "inspect": "node bin/fynio-ai.js inspect"
+  },
+  "keywords": [
+    "agents",
+    "agents-md",
+    "claude-md",
+    "opencode",
+    "claude-code",
+    "config",
+    "scripts"
+  ],
+  "license": "MIT",
+  "author": "Rodrigo García Trejo"
+}
